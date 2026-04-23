@@ -52,8 +52,8 @@ public class ProductCatalogue extends AbstractComponent {
 		prod.findElement(addToCart).click();
 		waitForElementToAppear(toastMessage);
 		waitForElementToDisappear(spinner);
-
-
+		
+		//System.out.print(false);
 	}
 	
 	
